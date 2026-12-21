@@ -1,0 +1,1219 @@
+# Kodi Media Center language file
+# Addon Name: Metropolis
+# Addon id: skin.metropolis
+# Addon Provider: jingai, Stoli, Amra
+msgid ""
+msgstr ""
+"Project-Id-Version: KODI Skins\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2026-12-21 23:33+0000\n"
+"Last-Translator: asereze <lmelonimamo@yahoo.it>\n"
+"Language-Team: Sardinian (Italy) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-metropolis/sc_it/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: sc_it\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
+
+msgctxt "Addon Summary"
+msgid "A Mix of Retro and Modern."
+msgstr "Retro e modernu, impare."
+
+msgctxt "Addon Description"
+msgid "Metropolis is designed to show as much media info as possible with easy to read text and icons. All while trying to keep the skin smooth and simple to use for all family members with multiple themes and customizable menus and views. Credit to Hitcher for Alaska Revisited which was used as a base for Metropolis."
+msgstr "Metropolis est pensada pro ammustrare totu sas informatziones de sos cuntenutos chi si podet, cun testos e iconas fàtziles de lèghere. E totu custu chirchende de mantènnere sa bestimenta flùida e fàtzile de impreare pro totu sos membros de sa famìlia, cun prus temas e cun menùs e vistas chi si podent personalizare. Gràtzias a Hitcher pro Alaska Revisited, chi est istada impreada comente base pro Metropolis."
+
+#strings 31000 thru 31999 reserved for skins
+msgctxt "#31001"
+msgid "View Options"
+msgstr "Optziones de vista"
+
+msgctxt "#31002"
+msgid "Home Artwork"
+msgstr "Illustratziones de sa pàgina printzipale"
+
+#empty string with id 31003
+msgctxt "#31004"
+msgid "Debug"
+msgstr "Depuratzione"
+
+msgctxt "#31005"
+msgid "Enable auto scrolling for text that does not fit on-screen"
+msgstr "Abìlita s'iscurrimentu automàticu pro su testu chi no intrat in s'ischermu"
+
+msgctxt "#31006"
+msgid "Shorter delay before auto scrolling"
+msgstr "Ritardu prus curtzu in antis de s'iscurrimentu automàticu"
+
+msgctxt "#31007"
+msgid "ON"
+msgstr "ATIVADU"
+
+#empty string with id 31008
+msgctxt "#31009"
+msgid "Browser"
+msgstr "Esploradore"
+
+msgctxt "#31010"
+msgid "N/A"
+msgstr "N/D"
+
+msgctxt "#31011"
+msgid "Metropolis"
+msgstr "Metropolis"
+
+msgctxt "#31012"
+msgid "Increase Star Rating"
+msgstr "Aumenta su votu cun isteddos"
+
+msgctxt "#31013"
+msgid "Select Weather icons"
+msgstr "Seletziona sas iconas de su mèteu"
+
+msgctxt "#31014"
+msgid "Select Weather fanart"
+msgstr "Seletziona sa fanart de su mèteu"
+
+msgctxt "#31015"
+msgid "Select Studio Logo icons"
+msgstr "Seletziona sas iconas de sos logotipos de sos istùdios"
+
+msgctxt "#31016"
+msgid "Select Record Label icons"
+msgstr "Seletziona sas iconas de sas etichetas de discos"
+
+msgctxt "#31017"
+msgid "Select Language Flag icons"
+msgstr "Seletziona sas iconas de sas banderas de sas limbas"
+
+msgctxt "#31018"
+msgid "Show User Rating instead of scraped Rating in Media Flag"
+msgstr "Ammustra su votu de s'utente imbetzes de su votu iscarrigadu in sos indicadores multimediales"
+
+#empty strings from id 31019 to 31020
+msgctxt "#31021"
+msgid "Decrease Star Rating"
+msgstr "Diminui su votu cun isteddos"
+
+#empty strings from id 31022 to 31023
+msgctxt "#31024"
+msgid "Icon Home layout"
+msgstr "Dispositzione de sa pàgina printzipale a iconas"
+
+msgctxt "#31025"
+msgid "Horizontal Text Home layout"
+msgstr "Dispositzione de sa pàgina printzipale cun testu orizontale"
+
+#empty strings from id 31026 to 31030
+msgctxt "#31031"
+msgid "Hide Movie Watched Status"
+msgstr "Cua s'istadu bidu de sos films"
+
+msgctxt "#31032"
+msgid "Hide TV Watched Status"
+msgstr "Cua s'istadu bidu de sas sèries TV"
+
+msgctxt "#31033"
+msgid "Hide Background Fanart"
+msgstr "Cua sa fanart de isfundu"
+
+msgctxt "#31034"
+msgid "Enable Dynamic Weather Artwork"
+msgstr "Abìlita sas illustratziones dinàmicas de su mèteu"
+
+msgctxt "#31035"
+msgid "Show Clean Library SubMenu items"
+msgstr "Ammustra sos elementos 'Lìmpia sa biblioteca' in su sutamenù"
+
+msgctxt "#31036"
+msgid "Hide Widgets until focused"
+msgstr "Cua sos trastos si non sunt seletzionados"
+
+msgctxt "#31037"
+msgid "Stretch background fanart to fit into viewable area"
+msgstr "Istira sa fanart de isfundu pro la adatare a s'àrea visìbile"
+
+#empty strings from id 31038 to 31053
+msgctxt "#31054"
+msgid "Logo"
+msgstr "Logotipu"
+
+#empty string with id 31055
+msgctxt "#31056"
+msgid "Enable Video/Album Art overlay"
+msgstr "Abìlita s'illustratzione subraposta de su vìdeu/de s'album"
+
+msgctxt "#31057"
+msgid "Enable Song Info text overlay"
+msgstr "Abìlita su testu subrapostu cun sas informatziones de sa cantzone"
+
+#empty strings from id 31058 to 31059
+msgctxt "#31060"
+msgid "Show Recently Added Items"
+msgstr "Ammustra sos elementos annantos de reghente"
+
+#empty strings from id 31061 to 31107
+msgctxt "#31108"
+msgid "Enable Debug Mode"
+msgstr "Abìlita sa modalidade de depuratzione"
+
+msgctxt "#31109"
+msgid "Enable Debug Grid"
+msgstr "Abìlita sa grìllia de depuratzione"
+
+#empty strings from id 31110 to 31117
+msgctxt "#31118"
+msgid "Filemanager"
+msgstr "Gestore de archìvios"
+
+#empty strings from id 31119 to 31124
+msgctxt "#31125"
+msgid "Hide Video Root"
+msgstr "Cua sa raighina de sos vìdeos"
+
+msgctxt "#31126"
+msgid "Extra Artwork Downloader"
+msgstr "Extra Artwork Downloader"
+
+msgctxt "#31127"
+msgid "TvTunes Downloader"
+msgstr "TvTunes Downloader"
+
+#empty strings from id 31128 to 31132
+msgctxt "#31133"
+msgid "Mute"
+msgstr "Istuda su sonu"
+
+#empty strings from id 31134 to 31135
+msgctxt "#31136"
+msgid "Video Info"
+msgstr "Informatziones de su vìdeu"
+
+msgctxt "#31137"
+msgid "Audio Info"
+msgstr "Informatziones de s'àudio"
+
+msgctxt "#31138"
+msgid "System Info"
+msgstr "Informatziones de sistema"
+
+msgctxt "#31139"
+msgid "Video decoder"
+msgstr "Decodificadore de vìdeu"
+
+msgctxt "#31140"
+msgid "Pixel format"
+msgstr "Formadu de sos pixels"
+
+msgctxt "#31141"
+msgid "Audio channels"
+msgstr "Canales de àudio"
+
+msgctxt "#31142"
+msgid "CPU used"
+msgstr "CPU impreada"
+
+msgctxt "#31143"
+msgid "Memory used"
+msgstr "Memòria impreada"
+
+#empty strings from id 31144 to 31158
+msgctxt "#31159"
+msgid "ffx2"
+msgstr "ffx2"
+
+msgctxt "#31160"
+msgid "ffx4"
+msgstr "ffx4"
+
+msgctxt "#31161"
+msgid "ffx8"
+msgstr "ffx8"
+
+msgctxt "#31162"
+msgid "ffx16"
+msgstr "ffx16"
+
+msgctxt "#31163"
+msgid "ffx32"
+msgstr "ffx32"
+
+msgctxt "#31164"
+msgid "rwx2"
+msgstr "rwx2"
+
+msgctxt "#31165"
+msgid "rwx4"
+msgstr "rwx4"
+
+msgctxt "#31166"
+msgid "rwx8"
+msgstr "rwx8"
+
+msgctxt "#31167"
+msgid "rwx16"
+msgstr "rwx16"
+
+msgctxt "#31168"
+msgid "rwx32"
+msgstr "rwx32"
+
+#empty strings from id 31169 to 31182
+msgctxt "#31183"
+msgid "Viewtype"
+msgstr "Tipu de vista"
+
+#empty strings from id 31184 to 31206
+msgctxt "#31207"
+msgid "Current"
+msgstr "Atuale"
+
+msgctxt "#31208"
+msgid "Last Updated:"
+msgstr "Ùrtima atualizatzione:"
+
+#empty string with id 31209
+msgctxt "#31210"
+msgid "Default Home layout"
+msgstr "Dispositzione predefinida de sa pàgina printzipale"
+
+msgctxt "#31211"
+msgid "Configure actions that can be used during playback · Configure how media content is played"
+msgstr "Cunfigura sas atziones chi si podent impreare durante sa riprodutzione · Cunfigura comente si riproduint sos cuntenutos multimediales"
+
+msgctxt "#31212"
+msgid "Manage your installed add-ons · Browse for and install add-ons from kodi.tv · Modify add-on settings"
+msgstr "Gesti sos cumplementos installados tuos · Chirca e installa cumplementos dae kodi.tv · Modìfica sas impostatziones de sos cumplementos"
+
+msgctxt "#31213"
+msgid "Configure display · Configure audio · Configure internet access · Configure power saving · Configure logging"
+msgstr "Cunfigura s'ischermu · Cunfigura s'àudio · Cunfigura s'atzessu a internet · Cunfigura su rispàrmiu de energia · Cunfigura su registru"
+
+#empty strings from id 31214 to 31215
+msgctxt "#31216"
+msgid "Configure skin · Configure region · Configure control · Configure screensaver · Configure master lock"
+msgstr "Cunfigura sa bestimenta · Cunfigura sa regione · Cunfigura su controllu · Cunfigura su sarvaischermu · Cunfigura su blocu printzipale"
+
+#empty string with id 31217
+msgctxt "#31218"
+msgid "Configure & manage media sharing services · Configure & manage the weather service"
+msgstr "Cunfigura e gesti sos servìtzios de cumpartzidura multimediale · Cunfigura e gesti su servìtziu de su mèteu"
+
+msgctxt "#31219"
+msgid "Configure controller settings · Configure rewind and autosave functions"
+msgstr "Cunfigura sas impostatziones de sos controlladores · Cunfigura sas funtziones de torrada in segus e de sarvamentu automàticu"
+
+msgctxt "#31220"
+msgid "Configure TV settings · Change full screen info · Manage EPG data settings"
+msgstr "Cunfigura sas impostatziones de sa TV · Càmbia sas informatziones a ischermu intreu · Gesti sas impostatziones de sos datos de s'EPG"
+
+msgctxt "#31221"
+msgid "Configure library sources · Show the media lists display content · Configure how library lists are navigated"
+msgstr "Cunfigura sas fontes de sa biblioteca · Cunfigura su chi s'ammustrat in sas listas de sos cuntenutos · Cunfigura comente si nàvigat in sas listas de sa biblioteca"
+
+#empty strings from id 31222 to 31243
+msgctxt "#31244"
+msgid "Playing"
+msgstr "In riprodutzione"
+
+#empty strings from id 31245 to 31248
+msgctxt "#31249"
+msgid "System Music Files"
+msgstr "Sonos de sistema"
+
+msgctxt "#31250"
+msgid "Current Selected"
+msgstr "Seletzione atuale"
+
+msgctxt "#31251"
+msgid "Current Playlist"
+msgstr "Iscalita atuale"
+
+#empty strings from id 31252 to 31269
+msgctxt "#31270"
+msgid "Enable Custom Button"
+msgstr "Abìlita su butone personalizadu"
+
+msgctxt "#31271"
+msgid "Favourite"
+msgstr "Preferidu"
+
+#empty strings from id 31272 to 31274
+msgctxt "#31275"
+msgid "Multi Image"
+msgstr "Prus immàgines"
+
+#empty string with id 31276
+msgctxt "#31277"
+msgid "Item"
+msgstr "Elementu"
+
+msgctxt "#31278"
+msgid "Open Playlist"
+msgstr "Aberi s'iscalita"
+
+msgctxt "#31279"
+msgid "Save Playlist"
+msgstr "Sarva s'iscalita"
+
+msgctxt "#31280"
+msgid "Close Playlist"
+msgstr "Serra s'iscalita"
+
+msgctxt "#31281"
+msgid "Items"
+msgstr "Elementos"
+
+msgctxt "#31282"
+msgid "Poster Wrap"
+msgstr "Cartellones a tziclu"
+
+msgctxt "#31283"
+msgid "Poster Fixed"
+msgstr "Cartellones fissos"
+
+msgctxt "#31284"
+msgid "Single Image"
+msgstr "Immàgine ùnica"
+
+msgctxt "#31285"
+msgid "List"
+msgstr "Lista"
+
+msgctxt "#31286"
+msgid "Banner"
+msgstr "Insigna"
+
+#empty strings from id 31287 to 31288
+msgctxt "#31289"
+msgid "Files"
+msgstr "Archìvios"
+
+#empty string with id 31290
+msgctxt "#31291"
+msgid "Landscape"
+msgstr "Orizontale"
+
+#empty string with id 31292
+msgctxt "#31293"
+msgid "Picture Grid"
+msgstr "Grìllia de immàgines"
+
+#empty strings from id 31294 to 31297
+msgctxt "#31298"
+msgid "Panel Square"
+msgstr "Pannellu cuadradu"
+
+msgctxt "#31299"
+msgid "Min"
+msgstr "Min"
+
+#empty strings from id 31300 to 31312
+msgctxt "#31313"
+msgid "Movie Set"
+msgstr "Colletzione de films"
+
+#empty strings from id 31314 to 31318
+msgctxt "#31319"
+msgid "Default Lyrics script"
+msgstr "Script predefinidu de sos testos de sas cantzones"
+
+#empty strings from id 31320 to 31321
+msgctxt "#31322"
+msgid "Show Media Totals"
+msgstr "Ammustra sos totales de sos cuntenutos"
+
+msgctxt "#31323"
+msgid "Widget Background Display Order"
+msgstr "Òrdine de visualizatzione de sos isfundos de sos trastos"
+
+msgctxt "#31324"
+msgid "Home Options"
+msgstr "Optziones de sa pàgina printzipale"
+
+msgctxt "#31325"
+msgid "Image Resources"
+msgstr "Resursas de immàgines"
+
+#empty strings from id 31326 to 31327
+msgctxt "#31328"
+msgid "Show Random Items"
+msgstr "Ammustra elementos a casu"
+
+msgctxt "#31329"
+msgid "Select item to set up:"
+msgstr "Seletziona s'elementu de impostare:"
+
+msgctxt "#31330"
+msgid "Scripts/Extras"
+msgstr "Script/Extra"
+
+msgctxt "#31331"
+msgid "Home Items"
+msgstr "Elementos de sa pàgina printzipale"
+
+msgctxt "#31332"
+msgid "Enable Extra Fanart"
+msgstr "Abìlita sas fanart extra"
+
+#empty string with id 31333
+msgctxt "#31334"
+msgid "Trailers"
+msgstr "Trailer"
+
+#empty string with id 31335
+msgctxt "#31336"
+msgid "Enable Kiosk mode"
+msgstr "Abìlita sa modalidade chioscu"
+
+msgctxt "#31337"
+msgid "Disable destructive Shutdown items"
+msgstr "Disabìlita sos elementos de istudadura perigulosos"
+
+msgctxt "#31338"
+msgid "Use simple Media Filter"
+msgstr "Imprea su filtru simpre de sos cuntenutos"
+
+#empty strings from id 31339 to 31340
+msgctxt "#31341"
+msgid "View information for your computer on such items as your network, graphics, hardware and storage space available"
+msgstr "Bide sas informatziones de s'elaboradore tuo subra de elementos comente sa rete, sa gràfica, s'hardware e s'ispàtziu de memòria disponìbile"
+
+msgctxt "#31342"
+msgid "Create and modify multiple user profiles for Kodi so that each member of your household can have their own video or music library"
+msgstr "Crea e modìfica prus profilos de utente pro Kodi, gasi chi cada membru de sa famìlia tua potzat tènnere sa biblioteca de vìdeos o de mùsica sua"
+
+msgctxt "#31343"
+msgid "Action films usually include high energy, big-budget physical stunts and chases, possibly with rescues, battles, fights, escapes, destructive crises (floods, explosions, natural disasters, fires, etc.), non-stop motion, spectacular rhythm and pacing, and adventurous, often two-dimensional 'good-guy' heroes (or recently, heroines) battling 'bad guys' - all designed for pure audience escapism."
+msgstr "Sos films de atzione de sòlitu cuntenent iscenas de energia manna, iscenas fìsicas perigulosas e persighiduras de costu mannu, a bortas cun sarvamentos, batallas, cumbatas, fuidas, crisis distrutoras (alluviones, esplosiones, disastros naturales, fogos, etc.), movimentu chene pàusa, ritmu e andamentu ispetaculares, e eroes 'bonos' (o, dae pagu, eroinas), aventurosos e meda bortas pagu cumplessos, chi cumbatent contra a sos 'malos': totu pensadu pro fàghere fuire su pùblicu dae sa realidade."
+
+msgctxt "#31344"
+msgid "Adventure films are usually exciting stories, with new experiences or exotic locales, very similar to or often paired with the action film genre. They can include traditional swashbucklers, serialized films, and historical spectacles, searches or expeditions for lost continents, \"jungle\" and \"desert\" epics, treasure hunts, disaster films, or searches for the unknown."
+msgstr "Sos films de aventura de sòlitu sunt istòrias chi apassionant, cun esperièntzias noas o logos esòticos, meda simigiantes a su gènere de sos films de atzione o meda bortas ligados a issu. Podent incluire films de capa e ispada traditzionales, films a puntadas e ispetàculos istòricos, chircas o ispeditziones pro agatare continentes pèrdidos, èpicas de sa \"foresta\" e de su \"desertu\", chircas de tesoros, films de disastros o chircas de su disconnotu."
+
+msgctxt "#31345"
+msgid "Action and Adventure movies are in most cases a cross over of each other. They usually have a continuous high level of energy, complicated stunts and other activities of such nature, chases, battles, disasters of all natures, explosions, historical figures, explorations, conquests, etc; and last, but not least, heroes."
+msgstr "Sos films de atzione e de aventura, in sa parte prus manna de sos casos, si mesturant s'unu cun s'àteru. De sòlitu tenent unu livellu de energia artu e sighidu, iscenas perigulosas complicadas e àteras atividades de custu tipu, persighiduras, batallas, disastros de onni genia, esplosiones, personàgios istòricos, esploratziones, conchistas, etc.; e, ùrtimos ma non pro importàntzia, eroes."
+
+msgctxt "#31346"
+msgid "This genre really began in 1970 as a sub-genre of Drama. They are films which explain human social and sexual values on a scale that only people over the age of 17 can really understand."
+msgstr "Custu gènere est cumintzadu a beru in su 1970 comente sutagènere de su drammàticu. Sunt films chi ispiegant sos valores sotziales e sessuales umanos a unu livellu chi petzi sas persones de prus de 17 annos podent cumprèndere a beru."
+
+msgctxt "#31347"
+msgid "Animations are not a strictly-defined genre category, but rather a film technique, noted for frame-by-frame creation. This includes claymation (use of clay objects), anime (a style of animation with its roots in Japanese comic books, usually adult-oriented sci-fi and fantasy) or CGI (computer-generated animation). Animated films are often considered kid or family-oriented films, although they may be enjoyed by all ages."
+msgstr "Sos films de animatzione non sunt una categoria de gènere definida in manera rigorosa, ma prus a prestu una tècnica tzinematogràfica, connota pro sa creatzione fotogramma pro fotogramma. Includet sa claymation (s'impreu de ogetos de arghidda), sos ànime (un'istile de animatzione chi tenet sas raighinas suas in sos manga giaponesos, de sòlitu de fantascièntzia e fantasy pro adultos) o sa CGI (animatzione generada cun su computer). Sos films de animatzione sunt cunsiderados meda bortas films pro pitzinnos o pro sa famìlia, mancari los potzant apretziare persones de totu sas edades."
+
+msgctxt "#31348"
+msgid "Anime, or Japanese animation, covers a much wider range of genres than can be found in most Western animation. There is anime for all age groups, and, while much of it fits into the same genres as any TV show or movie (comedy, romance, horror and action), there are several terms that are particular to anime."
+msgstr "Sos ànime, o animatzione giaponesa, cumprendent una gama de gèneres meda prus ampra de sa chi s'agatat in sa parte prus manna de s'animatzione otzidentale. B'at ànime pro totu sas fàscias de edade e, mancari una bona parte intret in sos matessi gèneres de cale si siat sèrie TV o film (cummèdia, romànticu, horror e atzione), b'at unos cantos tèrmines chi sunt tìpicos de sos ànime."
+
+msgctxt "#31349"
+msgid "Biographies are a sub-genre of the larger drama and epic film genres. These films depict the life of an important historical personage (or group) from the past or present era. They cross many genre types, since these films might showcase a western outlaw, a criminal, a musical composer, a religious figure, a war-time hero, an entertainer, an artist, an inventor or doctor, a politician or President, or an adventurer."
+msgstr "Sas biografias sunt unu sutagènere de sos gèneres prus mannos de su film drammàticu e èpicu. Custos films contant sa vida de unu personàgiu istòricu importante (o de unu grupu), de su passadu o de oe. Atraessant medas gèneres, ca custos films podent contare de unu bandidu de su Far West, de unu criminale, de unu mùsicu, de una figura religiosa, de un'eroe de gherra, de un'artista de s'ispetàculu, de un'artista, de un'inventore o de unu dotore, de unu polìticu o de unu presidente, o de un'esploradore."
+
+msgctxt "#31350"
+msgid "Bollywood is the informal term popularly used for the Hindi-language film industry based in Mumbai, Maharashtra, India. The term is often incorrectly used to refer to the whole of Indian cinema; it is only a part of the total Indian film industry, which includes several regional film industries sorted by language. Bollywood is the largest film producer in India and one of the largest centers of film production in the world."
+msgstr "Bollywood est su tèrmine informale impreadu in manera populare pro s'indùstria tzinematogràfica in limba hindi chi tenet sa sede in Mumbai, in su Maharashtra, in Ìndia. Su tèrmine s'imprea meda bortas in manera isballiada pro indicare totu su tzìnema indianu; ma est petzi una parte de s'indùstria tzinematogràfica indiana, chi cumprendet unas cantas indùstrias tzinematogràficas regionales divididas pro limba. Bollywood est su produtore de films prus mannu de s'Ìndia e unu de sos tzentros de produtzione tzinematogràfica prus mannos de su mundu."
+
+msgctxt "#31351"
+msgid "These are non-offensive, wholesome, and entertaining films (usually rated G) that do not include topics or scenes with violence, foul language and other profanity, religious issues, adult situations and so on, and are specifically designed for children 12 and under. Children's and family-oriented films may actually be suitable for all age groups, and cover a wide range of genre categories."
+msgstr "Sunt films chi no ofendent, sanos e ispassiosos (de sòlitu classificados G), chi non cuntenent argumentos o iscenas cun violèntzia, limbàgiu volgare e àteras volgaridades, chistiones religiosas, situatziones pro adultos e gasi sighende, e sunt pensados in manera ispetzìfica pro pitzinnos de 12 annos o de mancu. Sos films pro pitzinnos e pro sa famìlia, in realidade, podent èssere adatos a totu sas edades e cumprendent una gama ampra de categorias de gènere."
+
+msgctxt "#31352"
+msgid "This genre is comprised of theatrically released films (or TV Shows) that are entirely, or in large part, about the Christmas holiday. Films in this genre always feature important references to the holiday's symbols, such as family gatherings, trees and decorations, the Christ child, or Santa Claus."
+msgstr "Custu gènere cumprendet films essidos in sos tzìnemas (o sèries TV) chi contant, de su totu o in parte manna, sa festa de Nadale. Sos films de custu gènere tenent semper riferimentos importantes a sos sìmbulos de sa festa, comente sos addòbios de famìlia, sos àrbores e sos ornamentos, Gesùs pitzinnu o Babbu Nadale."
+
+msgctxt "#31353"
+msgid "Comedies are light-hearted plots consistently and deliberately designed to amuse and provoke laughter (with one-liners, jokes, etc.) by exaggerating the situation, the language, action, relationships and characters."
+msgstr "Sas cummèdias sunt tramas lèbias, pensadas a posta e cun costàntzia pro ispassiare e pro fàghere rìere (cun batutas, brullas, etc.), esagerende sa situatzione, su limbàgiu, s'atzione, sas relatziones e sos personàgios."
+
+msgctxt "#31354"
+msgid "This is a sub-genre of Musical. It includes filmed concerts by either a musical group of individual."
+msgstr "Est unu sutagènere de su musical. Cumprendet cuntzertos filmados de unu grupu musicale o de un'artista a sa sola."
+
+msgctxt "#31355"
+msgid "Crime films are developed around the sinister actions of criminals or mobsters, particularly bankrobbers, underworld figures, or ruthless hoodlums who operate outside the law, stealing and murdering their way through life. Criminal and gangster films are often categorized as film noir or detective-mystery films - because of underlying similarities between these cinematic forms."
+msgstr "Sos films de crìmine si isvilupant a inghìriu de sas atziones iscuras de criminales o de gangster, mescamente furones de bancas, personàgios de sa mala vida o bandidos chene piedade chi òperant foras de sa lege, furende e ochiende pro totu sa vida issoro. Sos films de criminales e de gangster sunt meda bortas classificados comente film noir o films politziescos e de misteru, pro more de sas simigiàntzias de fundu intre custas formas tzinematogràficas."
+
+msgctxt "#31356"
+msgid "Disaster films, a sub-genre of action films, hit their peak in the decade of the 1970s. Big-budget disaster films provided all-star casts and interlocking, Grand Hotel-type stories, with suspenseful action and impending crises in locales such as aboard imperiled airliners, trains, dirigibles, sinking or wrecked ocean-liners, or in towering burning skyscrapers, crowded stadiums or earthquake zones. Often noted for their visual and special effects, but not their acting performances."
+msgstr "Sos films de disastros, unu sutagènere de sos films de atzione, ant connotu s'època de oro issoro in sos annos '70. Sos films de disastros de costu mannu aiant atores famados meda e istòrias intritzadas a sa moda de Grand Hotel, cun atzione prena de tensione e crisis chi s'acùrtziant in logos comente aèreos in perìgulu, trenos, dirigìbiles, navios de lìnia chi afundant o naufragados, o in gratachelos artos chi brùsiant, in istàdios prenos de gente o in zonas de terremotos. Sunt connotos meda bortas pro sos efetos visivos e ispetziales, ma non pro s'interpretatzione de sos atores."
+
+msgctxt "#31357"
+msgid "Strictly speaking, documentary films are non-fictional, factual works of art. Originally, the earliest documentaries were either short newsreels, instructional pictures, or travelogues (termed actualities) without any creative story-telling or staging. But they have branched out and taken many forms, and have sometimes become propagandistic and non-objective. Mockumentaries are comedic parodies of documentaries."
+msgstr "A sa lìtera, sos documentàrios sunt òperas de arte non de fantasia, basadas in fatos reales. A su cumintzu, sos primos documentàrios fiant notitziàrios tzinematogràficos curtzos, films educativos o diàrios de biàgiu (chi si naraiant actualities) chene peruna narratzione creativa o messa in iscena. Ma posca si sunt isvilupados e ant pigadu medas formas, e a bortas ant fatu propaganda e non sunt istados ogetivos. Sos documentàrios fintos (mockumentary) sunt parodias còmicas de sos documentàrios."
+
+msgctxt "#31358"
+msgid "Dramas are serious, plot-driven presentations, portraying realistic characters, settings, life situations, and stories involving intense character development and interaction. Usually, they are not focused on special-effects, comedy, or action, Dramatic films are probably the largest film genre, with many subsets."
+msgstr "Sos drammas sunt rapresentatziones sèrias, cun sa trama in su tzentru, chi ritratant personàgios, ambientes, situatziones de vida e istòrias realìsticas cun un'isvilupu intensu de sos personàgios e de sas interatziones issoro. De sòlitu non si cuntzentrant in sos efetos ispetziales, in sa cummèdia o in s'atzione. Sos films drammàticos sunt probabilmente su gènere tzinematogràficu prus mannu, cun medas sutagèneres."
+
+msgctxt "#31359"
+msgid "These are non-offensive, wholesome, and entertaining films (usually rated G or PG) that do not include topics or scenes with violence, foul language and other profanity, religious issues, mature themes and so on, and are specifically designed for children 12 and under (or for family viewing). Children's and family-oriented films may actually be suitable for all age groups, and cover a wide range of genre categories."
+msgstr "Sunt films chi no ofendent, sanos e ispassiosos (de sòlitu classificados G o PG), chi non cuntenent argumentos o iscenas cun violèntzia, limbàgiu volgare e àteras volgaridades, chistiones religiosas, temas pro adultos e gasi sighende, e sunt pensados in manera ispetzìfica pro pitzinnos de 12 annos o de mancu (o pro bìdere in famìlia). Sos films pro pitzinnos e pro sa famìlia, in realidade, podent èssere adatos a totu sas edades e cumprendent una gama ampra de categorias de gènere."
+
+msgctxt "#31360"
+msgid "Fantasy films, usually considered a sub-genre, are most likely to overlap with the film genres of science fiction and horror, although they are distinct. Fantasies take the audience to netherworld places (or another dimension) where events are unlikely to occur in real life - they transcend the bounds of human possibility and physical laws. They often have an element of magic, myth, wonder, and the extraordinary."
+msgstr "Sos films fantasy, cunsiderados de sòlitu unu sutagènere, meda bortas si mesturant cun sos gèneres de sa fantascièntzia e de s'horror, mancari siant distintos. Sos fantasy giughent su pùblicu a logos de un'àteru mundu (o a un'àtera dimensione) in ue càpitant fatos improbàbiles in sa vida reale: superant sos lìmites de sas possibilidades umanas e de sas leges de sa fìsica. Meda bortas tenent un'elementu de màgia, de mitu, de meravìllia e de s'istraordinàriu."
+
+msgctxt "#31361"
+msgid "Film noir (meaning 'black film') is a distinct branch of the crime/gangster sagas from the 1930s. Strictly speaking, film noir is not a genre, but rather the mood, style or tone of various American films that evolved in the 1940s. Noirs are usually black and white films with primary moods of melancholy, alienation, bleakness, disillusionment, disenchantment, pessimism, ambiguity, moral corruption, evil, guilt and paranoia. They often feature a cynical, loner hero (anti-hero) and femme fatale, in a seedy big city."
+msgstr "Su film noir (chi cheret nàrrere 'film nieddu') est una branca distinta de sas sagas de criminales/gangster de sos annos '30. A sa lìtera, su film noir no est unu gènere, ma prus a prestu s'atmosfera, s'istile o su tonu de unos cantos films americanos chi si sunt isvilupados in sos annos '40. Sos noir de sòlitu sunt films in biancu e nieddu cun atmosferas printzipales de malinconia, alienatzione, disisperu, disillusione, ambiguidade, corrutzione morale, male, curpa e paranoia. Meda bortas tenent un'eroe tzìnicu e solitàriu (anti-eroe) e una femme fatale, in una tzitade manna e degradada."
+
+msgctxt "#31362"
+msgid "A game show is a type of radio or television program in which members of the public or celebrities, sometimes as part of a team, play a game which involves answering questions or solving puzzles usually for money and/or prizes. On some shows contestants compete against other players or another team while other shows involve contestants playing alone for a good outcome or a high score."
+msgstr "Unu cuncursu a dimandas est unu tipu de programma de ràdiu o de televisione in ue membros de su pùblicu o persones famadas, a bortas in iscuadra, giogant a unu giogu chi cunsistet in rispòndere a dimandas o in risòlvere enigmas, de sòlitu pro dinare e/o prèmios. In unos cantos programmas sos cuncurrentes cumpetent contra a àteros giogadores o a un'àtera iscuadra, in àteros imbetzes giogant a sa sola pro otènnere unu bonu resurtadu o unu puntègiu artu."
+
+#empty string with id 31363
+msgctxt "#31364"
+msgid "Contains content that is suitable only for adults. Titles in this category may include prolonged scenes of intense violence and/or graphic sexual content and nudity."
+msgstr "Cuntenet materiales adatos petzi pro adultos. Sos tìtulos de custa categoria podent incluire iscenas longas de violèntzia intensa e/o cuntenutos sessuales esplìtzitos e nudidade."
+
+msgctxt "#31365"
+msgid "Historical epics are epic films that take place in the historical past, often focusing on people who alter the course of history. A number of historical epics, especially those made in the 1950s and 1960s, are set in ancient times, particularly in Rome, Greece, or Egypt. Historical epics typically are more grand-scale than other types of epics, featuring elaborate sets and large numbers of extras."
+msgstr "Sos films èpicos istòricos sunt films èpicos ambientados in su passadu istòricu, chi meda bortas si cuntzentrant in persones chi ant cambiadu su cursu de s'istòria. Unos cantos films èpicos istòricos, mescamente sos fatos in sos annos '50 e '60, sunt ambientados in s'antighidade, in particulare in Roma, in Grètzia o in Egitu. De sòlitu sos èpicos istòricos sunt a iscala prus manna de sos àteros tipos de èpicos, cun iscenografias elaboradas e unu nùmeru mannu de cumparsas."
+
+#empty string with id 31366
+msgctxt "#31367"
+msgid "Horror films are designed to frighten and to invoke our hidden worst fears, often in a terrifying, shocking finale, while captivating and entertaining us at the same time in a cathartic experience. Horror films feature a wide range of styles, from the earliest silent Nosferatu classic, to today's CGI monsters and deranged humans. They are often combined with science fiction when the menace or monster is related to a corruption of technology, or when Earth is threatened by aliens."
+msgstr "Sos films horror sunt pensados pro fàghere tìmere e pro ischidare sas pauras peus chi tenimus cuadas, meda bortas cun unu finale ispramosu e impressionante, e in su matessi tempus nos ammajant e nos ispàssiant in un'esperièntzia de isfogu. Sos films horror tenent una gama ampra de istiles, dae su clàssicu mudu Nosferatu, unu de sos primos, a sos mostros in CGI e a sos èsseres umanos macos de oe. Meda bortas si cumbinant cun sa fantascièntzia, cando sa minetza o su mostru est ligadu a una corrutzione de sa tecnologia, o cando sa Terra est minetzada dae èsseres de àteros mundos."
+
+msgctxt "#31368"
+msgid "An independent film, or indie film, is a feature film that is produced mostly outside of a major film studio. The term also refers to art films which differ noticeably from most mass marketed films. Independent films are sometimes distinguishable by their content and style and the way in which the filmmakers' personal artistic vision is realized."
+msgstr "Unu film indipendente, o film indie, est unu film produidu pro su prus foras de sos istùdios tzinematogràficos mannos. Su tèrmine indicat puru sos films de autore chi sunt meda diferentes de sa parte prus manna de sos films pensados pro su mercadu de massa. Sos films indipendentes a bortas si distinghent pro su cuntenutu e pro s'istile, e pro sa manera de realizare s'idea artìstica personale de sos registas."
+
+msgctxt "#31369"
+msgid "An interview is a conversation between two people (the interviewer and the interviewee) where questions are asked by the interviewer to obtain information from the interviewee."
+msgstr "Un'intervista est unu diàlogu intre duas persones, in ue una de sas duas faghet dimandas a s'àtera (sa persone intervistada) pro otènnere informatziones."
+
+msgctxt "#31370"
+msgid "A sub-genre of the action film, martial arts films contain numerous fights between characters, usually as the films' primary appeal and entertainment value, and often as a method of storytelling and character expression and development. Martial arts are frequently featured in training scenes and other sequences in addition to fights. Martial arts films commonly include other types of action, such as stuntwork, chases, and/or gunfights."
+msgstr "Sutagènere de su film de atzione, sos films de artes martziales cuntenent medas cumbatas intre sos personàgios, de sòlitu comente atratzione printzipale e valore de ispàssiu de sos films, e meda bortas comente mètodu pro contare s'istòria e pro espressare e isvilupare sos personàgios. Sas artes martziales s'ammustrant meda bortas in iscenas de allenamentu e in àteras secuèntzias, in prus de sas cumbatas. Sos films de artes martziales de sòlitu includent àteros tipos de atzione, comente iscenas perigulosas, persighiduras e/o isparatòrias."
+
+msgctxt "#31371"
+msgid "Multi-episode, fictional program of limited duration, shown on a daily or weekly schedule, usually lasting fifteen hours or less in total running time. A good television miniseries can make the small screen seem huge. These programs are the best that TV has to offer: an excuse to sink in and lose yourself in a story that isn't over in just a couple of hours. The sets, the plots, and the acting make each of these essential miniseries an exquisite television experience."
+msgstr "Programma de fintzione a prus episòdios, de durada limitada, trasmitidu cada die o cada chida, chi de sòlitu durat in totu bìndighi oras o de mancu. Una bona sèrie televisiva curtza podet fàghere pàrrere mannu meda s'ischermu piticu. Custos programmas sunt su mègius chi sa TV tenet de frunire: una bona iscusa pro ti pèrdere in un'istòria chi non s'acabbat in duas oras ebbia. Sos ambientes, sas tramas e s'interpretatzione faghent de cada una de custas sèries curtzas fundamentales un'esperièntzia televisiva bella meda."
+
+msgctxt "#31372"
+msgid "Monster movie (also can be referred to as a creature feature or monster film) is a name commonly given to movies, which centre on the struggle between human beings and one or more monsters. The term is usually applied to films sometimes labelled as horror, fantasy or science fiction genre that involve fictional creatures, in most cases it is applied to films that feature more oversized monsters despite its history starting with adaptations of horror folklore and literature."
+msgstr "Film de mostros (narados puru creature feature o monster movie) est unu nùmene chi si dat de sòlitu a sos films chi contant su cunfrontu intre èsseres umanos e unu o prus mostros. Su tèrmine si dat de sòlitu a films classificados a bortas comente horror, fantasy o fantascièntzia, cun creaduras immaginàrias; in sa parte prus manna de sos casos si dat a films cun mostros mannos meda, mancari s'istòria sua siat cumintzada cun adatamentos de su folklore e de sa literadura horror."
+
+msgctxt "#31373"
+msgid "Music genre films will incorporate a lot of music but it will not necessarily be the focal point of the film, thus differentiating it from a Musical."
+msgstr "Sos films de gènere musicale includent meda mùsica, ma sa mùsica no est semper su tzentru de su film, e est custu chi los distinghet dae su musical."
+
+msgctxt "#31374"
+msgid "Musical/dance films are cinematic forms that emphasize full-scale scores or song and dance routines in a significant way (usually with a musical or dance performance integrated as part of the film narrative), or they are films that are centered on combinations of music, dance, song or choreography. Major subgenres include the musical comedy or the concert film."
+msgstr "Sos films musicales/de dantza sunt formas tzinematogràficas chi dant importàntzia manna a colunnas sonoras cumpletas o a nùmeros de cantu e de dantza (de sòlitu cun un'esibitzione musicale o de dantza integrada in sa narratzione de su film), o sunt films chi si cuntzentrant in cumbinatziones de mùsica, dantza e cantu. Intre sos sutagèneres printzipales b'at sa cummèdia musicale e su film de cuntzertu."
+
+msgctxt "#31375"
+msgid "Mystery film is a sub-genre of the more general category of crime film. It focuses on the efforts of the detective, private investigator or amateur sleuth to solve the mysterious circumstances of a crime by means of clues, investigation, and clever deduction."
+msgstr "Su film de misteru est unu sutagènere de sa categoria prus generale de su film de crìmine. Si cuntzentrat in sos isfortzos de su detective, de s'investigadore privadu o de s'investigadore diletante pro iscobèrrere sas tzircustàntzias misteriosas de unu crìmine impreende indìtzios, investigatziones e dedutziones inteligentes."
+
+msgctxt "#31376"
+msgid "A nature documentary is a documentary film about animals, plants, or other non-human living creatures, usually concentrating on film taken in their natural habitat. Such programmes are most frequently made for television, particularly for public broadcasting channels, but some are also made for the cinema."
+msgstr "Unu documentàriu naturalìsticu est unu documentàriu subra de animales, prantas o àteras creaduras bias no umanas, de sòlitu cun immàgines filmadas in s'ambiente naturale issoro. Custos programmas si faghent pro su prus pro sa televisione, mescamente pro sos canales pùblicos, ma unos cantos si faghent puru pro su tzìnema."
+
+msgctxt "#31377"
+msgid "Television news is considered by many to be the most influential medium for journalism. For most of the American public, local and national TV newscasts are the primary news sources."
+msgstr "Sas novas de sa televisione sunt cunsideradas dae medas su mèdiu prus influente pro su giornalismu. Pro sa parte prus manna de su pùblicu americanu, sos telegiornales locales e natzionales sunt sa fonte printzipale de novas."
+
+msgctxt "#31378"
+msgid "Apocalyptic fiction is a sub-genre of science fiction that is concerned with the end of civilization due to a catastrophe such as nuclear warfare, pandemic, impact event, cybernetic revolt, Technological Singularity, Dysgenics, supernatural phenomena, Ecological disaster, resource depletion or some other general disaster. Post-apocalyptic fiction is set in a world or civilization after such a disaster."
+msgstr "Sa fintzione apocalìtica est unu sutagènere de sa fantascièntzia chi contat sa fine de sa tzivilidade pro neghe de una catàstrofe comente una gherra nucleare, un'epidemia mundiale, s'impatu de unu corpus tzeleste, una rebellia de sas màchinas, sa singularidade tecnològica, sa degradatzione genètica, fenòmenos subrannaturales, unu disastru ambientale, s'esaurimentu de sas resursas o àteru disastru generale. Sa fintzione post-apocalìtica est ambientada in unu mundu o in una tzivilidade a pustis de unu disastru de custu tipu."
+
+msgctxt "#31379"
+msgid "Reality television is a genre of television programming that presents purportedly unscripted dramatic or humorous situations, documents actual events, and usually features ordinary people instead of professional actors, sometimes in a contest or other situation where a prize is awarded."
+msgstr "Sa televisione de sa realidade (reality) est unu gènere de programmatzione televisiva chi presentat situatziones drammàticas o còmicas chi diant dèpere èssere chene unu testu iscritu in antis, documentat fatos reales e de sòlitu ammustrat gente normale imbetzes de atores professionistas, a bortas in unu cuncursu o in àteras situatziones in ue si dat unu prèmiu."
+
+#empty string with id 31380
+msgctxt "#31381"
+msgid "A sub-genre for the most part, this category shares some features with romantic dramas, romantic comedies, and sexual/erotic films. These are love stories, or affairs of the heart that center on passion, emotion, and the romantic, affectionate involvement of the main characters (usually a leading man and lady), and the journey that their love takes through courtship or marriage. Romance films make the love story the main plot focus."
+msgstr "Est pro su prus unu sutagènere, e custa categoria tenet unos cantos aspetos in comunu cun sos drammas romànticos, cun sas cummèdias romànticas e cun sos films sessuales/eròticos. Sunt istòrias de amore, o chistiones de coro, chi si cuntzentrant in sa passione, in sas emotziones e in sa relatzione romàntica e afetuosa de sos personàgios printzipales (de sòlitu unu protagonista òmine e una protagonista fèmina), e in su caminu chi faghet s'amore issoro fintzas a su matrimòniu. Sos films romànticos faghent de s'istòria de amore su tzentru printzipale de sa trama."
+
+msgctxt "#31382"
+msgid "Sci-fi films are often quasi-scientific, visionary and imaginative - complete with heroes, aliens, distant planets, impossible quests, improbable settings, fantastic places, great dark and shadowy villains, futuristic technology, unknown and unknowable forces, and extraordinary monsters, either created by mad scientists or by nuclear havoc. Science fiction often expresses the potential of technology to destroy humankind and easily overlaps with horror films."
+msgstr "Sos films de fantascièntzia sunt meda bortas casi iscientìficos e prenos de immaginatzione e de fantasia, cun eroes, èsseres de àteros mundos, pranetas a tesu, chircas impossìbiles, ambientes improbàbiles, logos fantàsticos, malos mannos, iscuros e misteriosos, tecnologia de su benidore, fortzas disconnotas chi non si podent connòschere, e mostros istraordinàrios, creados dae iscientziados macos o dae disastros nucleares. Sa fantascièntzia meda bortas espressat su potentziale de sa tecnologia de distrùere s'umanidade, e est fàtzile chi si mesturet cun sos films horror."
+
+msgctxt "#31383"
+msgid "A short film is any film not long enough to be considered a feature film. No consensus exists as to where that boundary is drawn: the Academy of Motion Picture Arts and Sciences defines a short film as \"an original motion picture that has a running time of 40 minutes or less, including all credits\". The Internet Movie Database draws the line at 45 minutes."
+msgstr "Unu film curtzu est cale si siat film chi no est longu bastante pro èssere cunsideradu unu film longu. Non b'at acordu subra de ue pònnere su lìmite: s'Academy of Motion Picture Arts and Sciences definit unu film curtzu comente \"unu film originale chi tenet una durada de 40 minutos o de mancu, incluidos totu sos tìtulos de coda\". S'Internet Movie Database ponet su lìmite a 45 minutos."
+
+msgctxt "#31384"
+msgid "A soap opera, sometimes called 'soap' for short, is an ongoing, episodic work of dramatic fiction presented in serial format on television or radio. The name soap opera stems from the original dramatic serials broadcast on radio that had soap manufacturers such as Procter and Gamble, Colgate-Palmolive and Lever Brothers as sponsors and producers. These early radio series were broadcast in weekday daytime slots when most listeners would be housewives; thus the shows were aimed at and consumed by a predominantly female audience."
+msgstr "Una soap opera, a bortas narada 'soap' pro fàghere a lestru, est un'òpera de fintzione drammàtica a episòdios chi sighit in su tempus, presentada in formadu de sèrie in televisione o in ràdiu. Su nùmene soap opera benit dae sas sèries drammàticas originales trasmìtidas in ràdiu chi teniant comente patrotzinadores e produtores fabricantes de sabone comente Procter and Gamble, Colgate-Palmolive e Lever Brothers. Custas primas sèries radiofònicas fiant trasmìtidas in sas oras de sa die de sas dies de traballu, cando sa parte prus manna de sos ascurtadores fiant fèminas de domo; pro custu sos programmas fiant pensados pro unu pùblicu pro su prus feminile, chi fiat su chi los ascurtaiat."
+
+#empty string with id 31385
+msgctxt "#31386"
+msgid "Films that have a sports setting (football or baseball stadium, arena, or the Olympics, etc.), event (the 'big game,' 'fight,' 'race,' or 'competition'), and/or athlete (boxer, racer, surfer, etc.) that are central and predominant in the story. Sports films may be fictional or non-fictional; and they are a hybrid sub-genre category, although they are often dramas or comedy films, and occasionally documentaries or biopics."
+msgstr "Films chi tenent un'ambiente isportivu (unu istàdiu de fùbalu o de baseball, un'arena o sas Olimpìades, etc.), un'eventu (sa 'partida manna', sa 'cumbata', sa 'cursa' o sa 'gara') e/o un'atleta (unu pùgile, unu pilota, un'atleta de surf, etc.) chi sunt tzentrales e dominantes in s'istòria. Sos films isportivos podent èssere de fintzione o non de fintzione; e sunt unu sutagènere ìbridu, mancari meda bortas siant drammas o cummèdias, e a bortas documentàrios o biografias."
+
+msgctxt "#31387"
+msgid "The spy film genre deals with the subject of fictional espionage, either in a realistic way (such as the adaptations of John Le Carré) or as a basis for fantasy (such as James Bond). Many novels in the spy fiction genre have been adapted as films, including works by John Buchan, John Le Carré, Ian Fleming and Len Deighton. It is a significant aspect of British cinema, with leading British directors such as Alfred Hitchcock and Carol Reed making notable contributions and many films set in the British Secret Service."
+msgstr "Su gènere de sos films de ispias tratat s'argumentu de s'ispionàgiu de fintzione, siat in manera realìstica (comente sos adatamentos de John Le Carré) siat comente base pro sa fantasia (comente James Bond). Medas romanzos de su gènere de ispias sunt istados adatados pro su tzìnema, intre custos òperas de John Buchan, John Le Carré, Ian Fleming e Len Deighton. Est un'aspetu importante de su tzìnema britànnicu, cun registas britànnicos de primu pianu comente Alfred Hitchcock e Carol Reed chi ant dadu cuntributos de importu, e cun medas films ambientados in su Servìtziu Segretu Britànnicu."
+
+msgctxt "#31388"
+msgid "A play is a form of literature written by a playwright, usually consisting of scripted dialogue between characters, intended for theatrical performance rather than just reading. There are rare dramatists, notably George Bernard Shaw, who have had little preference whether their plays were performed or read. The term \"play\" can refer to both the written works of playwrights and to their complete theatrical performance."
+msgstr "Un'òpera de teatru est una forma de literadura iscrita dae unu drammaturgu, chi de sòlitu cunsistet in diàlogos iscritos intre personàgios, pensada pro sa rapresentatzione teatrale prus che pro sa letura ebbia. B'at pagos autores de teatru, mescamente George Bernard Shaw, chi non teniant preferèntzias si sas òperas issoro fiant rapresentadas o lèghidas. Su tèrmine \"òpera de teatru\" podet indicare siat sas òperas iscritas de sos drammaturgos siat sa rapresentatzione teatrale cumpleta issoro."
+
+msgctxt "#31389"
+msgid "Stand-up comedy is a comedic art form. Usually, a comedian performs in front of a live audience, speaking directly to them. Their performances are sometimes filmed for later release via DVD, the internet, and television. The performer is commonly known as a comic, stand-up comic, stand-up comedian or simply a stand-up."
+msgstr "Sa stand-up comedy est una forma de arte còmica. De sòlitu, un'artista còmicu faghet s'ispetàculu suo dae in antis de unu pùblicu in direta, faeddende deretu cun issu. A bortas sos ispetàculos suos si filmant pro los publicare a pustis in DVD, in internet e in televisione. S'artista est connotu de sòlitu comente còmicu, còmicu de stand-up, stand-up comedian o petzi stand-up."
+
+msgctxt "#31390"
+msgid "A superhero film, or Comic Book film, is an action, fantasy or science fiction film that is focused on the actions of one or more superheroes, individuals who usually possess superhuman abilities relative to a normal person and are dedicated to protecting the public. These films are almost always action-oriented, and the first film of a particular character often includes a focus on the origin of the special powers including the first fight against the character's most famous archenemy or supervillain."
+msgstr "Unu film de supereroes, o Comic Book film, est unu film de atzione, fantasy o fantascièntzia chi si cuntzentrat in sas atziones de unu o prus supereroes, persones chi de sòlitu tenent capatzidades sovrumanas in cunfrontu a una persone normale e chi si dèdicant a protègere sa gente. Custos films sunt casi semper de atzione, e su primu film de unu personàgiu meda bortas si cuntzentrat in s'orìgine de sos poderes ispetziales suos, cun sa prima cumbata contra a s'inimigu prus famadu suo, unu malu cun poderes ispetziales."
+
+msgctxt "#31391"
+msgid "Supernatural films, a sub-genre category, may be combined with other genres, including comedy, sci-fi, fantasy or horror. They have themes including gods or goddesses, ghosts, apparitions, spirits, miracles, and other similar ideas or depictions of extraordinary phenomena."
+msgstr "Sos films subrannaturales, unu sutagènere, si podent cumbinare cun àteros gèneres, comente sa cummèdia, sa fantascièntzia, su fantasy o s'horror. Tenent temas comente deos o deas, pantasmas, aparitziones, ispìritos, miràculos e àteras ideas simigiantes o rapresentatziones de fenòmenos istraordinàrios."
+
+msgctxt "#31392"
+msgid "A talk show (American and Australian English) or chat show (British) is a television or radio program where one person (or group of people) discuss various topics put forth by a talk show host. Sometimes, talk shows feature a panel of guests, usually consisting of a group of people who are learned or who have great experience in relation to whatever issue is being discussed on the show for that episode. Other times, a single guest discusses their work or area of expertise with a host or co-hosts."
+msgstr "Unu talk show (in inglesu americanu e australianu) o chat show (in inglesu britànnicu) est unu programma de televisione o de ràdiu in ue una persone (o unu grupu de persones) chistionat de diferentes argumentos propostos dae su presentadore. A bortas, sos talk show tenent unu grupu de invitados, de sòlitu persones istruidas o cun meda esperièntzia subra de s'argumentu chi si chistionat in cussa puntada. Àteras bortas, un'invitadu ebbia chistionat de su traballu suo o de su campu de cumpetèntzia sua cun unu presentadore o cun prus presentadores."
+
+msgctxt "#31393"
+msgid "Thrillers (or Suspense films) are often hybrids with other genres - there are action-thrillers, crime-caper thrillers, western-thrillers, film-noir thrillers, even romantic comedy-thrillers. Another closely-related genre is the horror film genre. They are types of films known to promote intense excitement, suspense, a high level of anticipation, ultra-heightened expectation, uncertainty, anxiety, and nerve-wracking tension. Spy films may be considered a type of thriller/suspense film."
+msgstr "Sos thriller (o films de tensione) meda bortas sunt ìbridos cun àteros gèneres: b'at thriller de atzione, thriller de crìmine e de furas, thriller western, thriller noir, fintzas cummèdias romànticas thriller. Un'àteru gènere meda ligadu est s'horror. Sunt films connotos pro creare emotzione intensa, tensione, isetu mannu, aspetativas artas meda, intzertesa, ansiedade e una tensione chi ponet sos nèrvios a dura proa. Sos films de ispias si podent cunsiderare unu tipu de thriller/film de tensione."
+
+msgctxt "#31394"
+msgid "War films are a film genre concerned with warfare, usually about naval, air or land battles, sometimes focusing instead on prisoners of war, covert operations, military training or other related subjects. At times war films focus on daily military or civilian life in wartime without depicting battles. Their stories may be fiction, based on history, docudrama, biographical, or even alternate history fiction."
+msgstr "Sos films de gherra sunt unu gènere tzinematogràficu chi tratat sa gherra, de sòlitu batallas navales, aèreas o de terra, e a bortas si cuntzentrant imbetzes in presoneris de gherra, in operatziones segretas, in s'istrutzione militare o in àteros argumentos ligados. A bortas sos films de gherra si cuntzentrant in sa vida de onni die de sos militares o de sos tziviles in tempus de gherra, chene ammustrare batallas. Sas istòrias issoro podent èssere de fintzione, basadas in s'istòria, a mesu intre documentàriu e dramma, biogràficas, o fintzas de istòria alternativa."
+
+msgctxt "#31395"
+msgid "Westerns are the major defining genre of the American film industry - a eulogy to the early days of the expansive American frontier. They are one of the oldest, most enduring genres with very recognizable plots, elements, and characters (six-guns, horses, dusty towns and trails, cowboys, Indians, etc.). Over time, westerns have been re-defined, re-invented and expanded, dismissed, re-discovered, and spoofed."
+msgstr "Sos western sunt su gènere chi prus definit s'indùstria tzinematogràfica americana: unu cantu a sas primas dies de sa frontera americana in espansione. Sunt unu de sos gèneres prus antigos e chi ant duradu de prus, cun tramas, elementos e personàgios chi si connoschent deretu (pistolas a ses corpos, caddos, biddas e camineras pruerosas, bacàrgios, indianos, etc.). Cun su tempus, sos western sunt istados torrados a definire, torrados a imbentare e ismanniados, abbandonados, torrados a iscobèrrere e leados in giru."
+
+msgctxt "#31396"
+msgid "Wrestling is a martial art that uses grappling type techniques such as clinch fighting, throws and takedowns, joint locks, pins and other grappling holds. A wrestling bout is a physical competition, between two (occasionally more) competitors or sparring partners, who attempt to gain and maintain a superior position. There are a wide range of styles with varying rules with both traditional historic and modern styles."
+msgstr "S'istrumpa est un'arte martziale chi impreat tècnicas de presa, comente sa cumbata a corpus a corpus, sas betadas a terra, sas levas a sas articulatziones, sos blocos e àteras presas. Un'incontru de istrumpa est una gara fìsica intre duos (a bortas prus) cuncurrentes o cumpàngios de allenamentu, chi chircant de otènnere e de mantènnere una positzione de vantàgiu. B'at una gama ampra de istiles cun règulas diferentes, siat istòricos e traditzionales siat modernos."
+
+msgctxt "#31397"
+msgid "Epics include costume dramas, historical dramas, war films, medieval romps, or 'period pictures' that often cover a large expanse of time set against a vast, panoramic backdrop. Epics often share elements of the elaborate adventure films genre. Epics take an historical or imagined event, mythic, legendary, or heroic figure, and add an extravagant setting and lavish costumes, accompanied by grandeur and spectacle, dramatic scope, high production values, and a sweeping musical score."
+msgstr "Sos films èpicos cumprendent sos drammas cun bestimentas de època, sos drammas istòricos, sos films de gherra, sas aventuras medievales o sos films ambientados in àteras èpocas, chi meda bortas abbratzant unu perìodu longu de tempus, in un'isfundu mannu e panoràmicu. Sos èpicos meda bortas tenent in comunu elementos de su gènere elaboradu de sos films de aventura. Sos èpicos pigant unu fatu istòricu o immaginàriu, o una figura mìtica, legendària o eròica, e bi annanghent un'ambiente ricu e bestimentas de lussu, cun grandesa e ispetàculu, respiru drammàticu, produtziones de calidade arta e una colunna sonora grandiosa."
+
+msgctxt "#31398"
+msgid "Films that have no synchronized soundtrack and no spoken dialogue, until the dawn of the talkies in the late 1920s. Films without dialogue featured titles for dialogue segments, and often were accompanied by live music."
+msgstr "Films chene una colunna sonora sincronizada e chene diàlogos faeddados, fintzas a s'arribu de su tzìnema sonoru a sa fine de sos annos '20. Sos films chene diàlogos ammustraiant cartellos cun su testu de sos diàlogos, e meda bortas fiant acumpangiados dae mùsica in direta."
+
+msgctxt "#31399"
+msgid "Lighter Background Fanart diffuse overlay"
+msgstr "Velu prus craru subra de sa fanart de isfundu"
+
+msgctxt "#31400"
+msgid "Hide Current Temperature and Weather Conditions"
+msgstr "Cua sa temperadura atuale e sas cunditziones de su tempus"
+
+msgctxt "#31401"
+msgid "Hide Clock"
+msgstr "Cua su rellògiu"
+
+msgctxt "#31402"
+msgid "Use Plot Summary in other views"
+msgstr "Imprea sa sìntesi de sa trama in sas àteras vistas"
+
+msgctxt "#31403"
+msgid "Hide Media Flags"
+msgstr "Cua sos indicadores multimediales"
+
+msgctxt "#31404"
+msgid "Hide Rating and Studio Flags"
+msgstr "Cua sos indicadores de votu e de istùdiu"
+
+msgctxt "#31405"
+msgid "Hide Movie Taglines"
+msgstr "Cua sos motos de sos films"
+
+msgctxt "#31406"
+msgid "Fanart Views: Classic Frame"
+msgstr "Vistas fanart: cornitze clàssica"
+
+msgctxt "#31407"
+msgid "*Press UP for full cast and photos*"
+msgstr "*Incarca A SUSU pro totu sos atores e sas fotografias*"
+
+msgctxt "#31408"
+msgid "Cinema Experience"
+msgstr "Cinema Experience"
+
+msgctxt "#31409"
+msgid "Finish"
+msgstr "Acabba"
+
+msgctxt "#31410"
+msgid "Prefer Landscape to Fanart (except background)"
+msgstr "Preferi s'immàgine orizontale a sa fanart (foras de s'isfundu)"
+
+msgctxt "#31411"
+msgid "*Press DOWN to exit*"
+msgstr "*Incarca A BASSU pro essire*"
+
+msgctxt "#31412"
+msgid "*Press UP to select a profile*"
+msgstr "*Incarca A SUSU pro seletzionare unu profilu*"
+
+msgctxt "#31413"
+msgid "Local subtitle available"
+msgstr "Sutatìtulu locale disponìbile"
+
+msgctxt "#31414"
+msgid "Gallery"
+msgstr "Galleria"
+
+msgctxt "#31415"
+msgid "Square"
+msgstr "Cuadradu"
+
+msgctxt "#31416"
+msgid "Tall Genre"
+msgstr "Gènere artu"
+
+msgctxt "#31417"
+msgid "*help text*"
+msgstr "*testu de agiudu*"
+
+msgctxt "#31418"
+msgid "Hide all"
+msgstr "Cua totu"
+
+msgctxt "#31419"
+msgid "Music Settings"
+msgstr "Impostatziones de sa mùsica"
+
+msgctxt "#31420"
+msgid "Video Settings"
+msgstr "Impostatziones de su vìdeu"
+
+msgctxt "#31421"
+msgid "Video OSD: Show ClearArt/Logo"
+msgstr "OSD de su vìdeu: ammustra ClearArt/logotipu"
+
+msgctxt "#31422"
+msgid "Logo View: Show only one item at a time"
+msgstr "Vista de sos logotipos: ammustra un'elementu ebbia a sa borta"
+
+msgctxt "#31423"
+msgid "Author"
+msgstr "Autore"
+
+msgctxt "#31424"
+msgid "Poster & Fanart"
+msgstr "Cartellone e fanart"
+
+msgctxt "#31425"
+msgid "Video OSD: Show Thumbnail"
+msgstr "OSD de su vìdeu: ammustra sa miniatura"
+
+msgctxt "#31426"
+msgid "TV Show Next Aired Date display"
+msgstr "Visualizatzione de sa data de sa trasmissione imbeniente de sas sèries TV"
+
+msgctxt "#31427"
+msgid "Next Episode"
+msgstr "Episòdiu imbeniente"
+
+msgctxt "#31428"
+msgid "TV Guide"
+msgstr "Ghia TV"
+
+msgctxt "#31429"
+msgid "Display Path in Info Dialog instead of Rating"
+msgstr "Ammustra su percursu in sa ventana de informatziones imbetzes de su votu"
+
+msgctxt "#31430"
+msgid "Poster Wrap Large"
+msgstr "Cartellones a tziclu mannos"
+
+msgctxt "#31431"
+msgid "Click to reset Metropolis to defaults"
+msgstr "Incarca pro ripristinare sos valores predefinidos de Metropolis"
+
+msgctxt "#31432"
+msgid "Visualization Background: Ken Burns effect"
+msgstr "Isfundu de sa visualizatzione: efetu Ken Burns"
+
+msgctxt "#31433"
+msgid "Visualization Background: Fanart"
+msgstr "Isfundu de sa visualizatzione: fanart"
+
+msgctxt "#31434"
+msgid "Visualization Background: Extra Fanart"
+msgstr "Isfundu de sa visualizatzione: fanart extra"
+
+msgctxt "#31435"
+msgid "Visualization Background: Artist Slideshow"
+msgstr "Isfundu de sa visualizatzione: Presentatzione de sos artistas"
+
+msgctxt "#31436"
+msgid "Use Slim Seekbar"
+msgstr "Imprea un'istanga de avantzamentu fine"
+
+msgctxt "#31437"
+msgid "Enable TV Tunes script"
+msgstr "Abìlita su script TV Tunes"
+
+msgctxt "#31438"
+msgid "Recent"
+msgstr "Reghentes"
+
+msgctxt "#31439"
+msgid "Banner & Poster"
+msgstr "Insigna e cartellone"
+
+msgctxt "#31440"
+msgid "View Types"
+msgstr "Tipos de vista"
+
+msgctxt "#31441"
+msgid "Hide"
+msgstr "Cua"
+
+msgctxt "#31442"
+msgid "Banner & Fanart"
+msgstr "Insigna e fanart"
+
+msgctxt "#31443"
+msgid "Pseudo TV"
+msgstr "Pseudo TV"
+
+msgctxt "#31444"
+msgid "Auto Login"
+msgstr "Atzessu automàticu"
+
+msgctxt "#31445"
+msgid "Picture Settings"
+msgstr "Impostatziones de sas immàgines"
+
+msgctxt "#31446"
+msgid "Fullscreen"
+msgstr "Ischermu intreu"
+
+msgctxt "#31447"
+msgid "Use Realistic Weather Icons"
+msgstr "Imprea iconas de su mèteu realìsticas"
+
+msgctxt "#31448"
+msgid "Show Plot only in Info dialog"
+msgstr "Ammustra sa trama petzi in sa ventana de informatziones"
+
+msgctxt "#31449"
+msgid "Show Recommended Items"
+msgstr "Ammustra sos elementos cussigiados"
+
+msgctxt "#31450"
+msgid " - changing the options below requires a restart -"
+msgstr " - si càmbias sas optziones chi sighint, depes torrare a aviare -"
+
+msgctxt "#31451"
+msgid "Recommended"
+msgstr "Cussigiadu"
+
+msgctxt "#31452"
+msgid "Visualization: Use Slim Info Overlay"
+msgstr "Visualizatzione: imprea sas informatziones subrapostas in formadu ridùidu"
+
+msgctxt "#31453"
+msgid "Show Date instead of Day of Week"
+msgstr "Ammustra sa data imbetzes de sa die de sa chida"
+
+msgctxt "#31454"
+msgid "Visualization: Show player position and time in Info Overlay"
+msgstr "Visualizatzione: ammustra sa positzione e su tempus de su leghidore in sas informatziones subrapostas"
+
+msgctxt "#31455"
+msgid "Visualization: Hide Clock and Temp in Info Overlay"
+msgstr "Visualizatzione: cua su rellògiu e sa temperadura in sas informatziones subrapostas"
+
+msgctxt "#31456"
+msgid "- Override default link"
+msgstr "- Sostitui su ligàmene predefinidu"
+
+msgctxt "#31457"
+msgid "Shortcuts"
+msgstr "Incurtzaduras"
+
+msgctxt "#31458"
+msgid "Set Timer"
+msgstr "Imposta su temporizadore"
+
+msgctxt "#31459"
+msgid "Cancel Timer"
+msgstr "Annulla su temporizadore"
+
+msgctxt "#31460"
+msgid "Games"
+msgstr "Giogos"
+
+msgctxt "#31461"
+msgid "Games Tall"
+msgstr "Giogos artos"
+
+msgctxt "#31462"
+msgid "Games Square"
+msgstr "Giogos cuadrados"
+
+msgctxt "#31463"
+msgid "Games Wide"
+msgstr "Giogos largos"
+
+msgctxt "#31464"
+msgid "Show Plot in Fullscreen Info"
+msgstr "Ammustra sa trama in sas informatziones a ischermu intreu"
+
+msgctxt "#31465"
+msgid "Clean Library"
+msgstr "Lìmpia sa biblioteca"
+
+msgctxt "#31466"
+msgid "Foreign is not technically a genre, but likely includes films with dialog in a tongue not native to the viewer."
+msgstr "Foreign (istràngiu) no est unu gènere in sentidu tècnicu, ma probabilmente cumprendet films cun diàlogos in una limba chi no est sa limba materna de chie los bidet."
+
+msgctxt "#31467"
+msgid "Holiday is a very broad genre, encompassing films that center around a certain holiday, such as Christmas, Halloween, Easter, etc."
+msgstr "Holiday (festas) est unu gènere ampru meda, chi cumprendet films chi tenent comente tema una festa ispetzìfica, comente Nadale, Halloween, Pasca, etc."
+
+msgctxt "#31468"
+msgid "Services"
+msgstr "Servìtzios"
+
+msgctxt "#31469"
+msgid "Appearance"
+msgstr "Aparèntzia"
+
+msgctxt "#31470"
+msgid "Prefer ClearLogo to ClearArt"
+msgstr "Preferi su ClearLogo a su ClearArt"
+
+msgctxt "#31471"
+msgid "Show Status"
+msgstr "Ammustra s'istadu"
+
+msgctxt "#31472"
+msgid "Ended"
+msgstr "Acabbada"
+
+msgctxt "#31473"
+msgid "unmixed"
+msgstr "no ammisturadu"
+
+msgctxt "#31474"
+msgid "Use one button to toggle subtitles"
+msgstr "Imprea unu butone ebbia pro ativare o disativare sos sutatìtulos"
+
+msgctxt "#31475"
+msgid "Default OSD button"
+msgstr "Butone predefinidu de s'OSD"
+
+msgctxt "#31476"
+msgid "OSD: Fade away when paused"
+msgstr "OSD: isfuma cando est in pàusa"
+
+msgctxt "#31477"
+msgid "- Fade delay"
+msgstr "- Ritardu de s'isfumadura"
+
+msgctxt "#31478"
+msgid "Hide default submenu items"
+msgstr "Cua sos elementos predefinidos de su sutamenù"
+
+msgctxt "#31479"
+msgid "Poster Fixed Large"
+msgstr "Cartellones fissos mannos"
+
+msgctxt "#31480"
+msgid "Show IMDb Ranking Media Flag"
+msgstr "Ammustra s'indicadore de sa classìfica de IMDb"
+
+msgctxt "#31481"
+msgid "Show Votes instead of Top250 always"
+msgstr "Ammustra semper sos votos imbetzes de sa Top250"
+
+msgctxt "#31482"
+msgid "Install"
+msgstr "Installa"
+
+msgctxt "#31483"
+msgid "Banner View: Number of rows"
+msgstr "Vista a insignas: nùmeru de filas"
+
+msgctxt "#31484"
+msgid "Order"
+msgstr "Òrdine"
+
+#empty strings from id 31485 to 31599
+#PVR Resources
+msgctxt "#31600"
+msgid "Enable Live TV (PVR) support"
+msgstr "Abìlita su suportu pro sa TV in direta (PVR)"
+
+msgctxt "#31601"
+msgid "Live TV"
+msgstr "TV in direta"
+
+msgctxt "#31602"
+msgid "Live Radio"
+msgstr "Ràdiu in direta"
+
+#empty strings from id 31603 to 31604
+msgctxt "#31605"
+msgid "Add Group"
+msgstr "Annanghe unu grupu"
+
+msgctxt "#31606"
+msgid "Rename Group"
+msgstr "Càmbia su nùmene de su grupu"
+
+msgctxt "#31607"
+msgid "Delete Group"
+msgstr "Iscantzella su grupu"
+
+msgctxt "#31608"
+msgid "Hidden Channels"
+msgstr "Canales cuados"
+
+#empty string with id 31609
+msgctxt "#31610"
+msgid "Scheduled Time"
+msgstr "Ora programmada"
+
+msgctxt "#31611"
+msgid "PVR Status"
+msgstr "Istadu de su PVR"
+
+#empty strings from id 31612 to 31699
+msgctxt "#31700"
+msgid "7 Day Forecast"
+msgstr "Previsiones de 7 dies"
+
+msgctxt "#31701"
+msgid "12 Hour Forecast"
+msgstr "Previsiones de 12 oras"
+
+msgctxt "#31702"
+msgid "36 Hour Forecast"
+msgstr "Previsiones de 36 oras"
+
+msgctxt "#31703"
+msgid "Pressure"
+msgstr "Pressione"
+
+msgctxt "#31704"
+msgid "Clouds"
+msgstr "Nues"
+
+msgctxt "#31705"
+msgid "Average"
+msgstr "Mèdia"
+
+msgctxt "#31706"
+msgid "Maximum"
+msgstr "Màssimu"
+
+msgctxt "#31707"
+msgid "Minimum"
+msgstr "Mìnimu"
+
+msgctxt "#31708"
+msgid "Moon Phase"
+msgstr "Fase de sa luna"
+
+msgctxt "#31709"
+msgid "Precipitation"
+msgstr "Pretzipitatziones"
+
+msgctxt "#31710"
+msgid "Use extended weather"
+msgstr "Imprea su mèteu estèndidu"
+
+msgctxt "#31711"
+msgid "Show weather forecast on home screen"
+msgstr "Ammustra sas previsiones de su mèteu in sa pàgina printzipale"
+
+msgctxt "#31712"
+msgid "Crop Thumbnails in Music Video Gallery View"
+msgstr "Retàllia sas miniaturas in sa vista galleria de sos vìdeos musicales"
+
+msgctxt "#31713"
+msgid "Custom Home Shortcut"
+msgstr "Incurtzadura personalizada de sa pàgina printzipale"
+
+msgctxt "#31714"
+msgid "Label and Shortcut"
+msgstr "Eticheta e incurtzadura"
+
+msgctxt "#31715"
+msgid "Icon"
+msgstr "Icona"
+
+msgctxt "#31716"
+msgid "Wallpaper"
+msgstr "Isfundu"
+
+msgctxt "#31717"
+msgid "Precip"
+msgstr "Pretzipitatziones"
+
+msgctxt "#31718"
+msgid "Home Furniture"
+msgstr "Elementos de s'interfache de sa pàgina printzipale"
+
+msgctxt "#31719"
+msgid "Reset Home Furniture to defaults"
+msgstr "Riprìstina sos elementos predefinidos de s'interfache de sa pàgina printzipale"
+
+msgctxt "#31720"
+msgid "Remove the shortcut.  This cannot be undone."
+msgstr "Boga s'incurtzadura.  Custu non si podet annullare."
+
+msgctxt "#31721"
+msgid "Move the shortcut up in vertical views or left in horizontal views.  In horizontal views the third menu item is in the center."
+msgstr "Moe s'incurtzadura a susu in sas vistas verticales o a manca in sas vistas orizontales.  In sas vistas orizontales su tertzu elementu de su menù est in su tzentru."
+
+msgctxt "#31722"
+msgid "Move the shortcut down in vertical views or right in horizontal views.  In horizontal views the third menu item is in the center."
+msgstr "Moe s'incurtzadura a bassu in sas vistas verticales o a dereta in sas vistas orizontales.  In sas vistas orizontales su tertzu elementu de su menù est in su tzentru."
+
+msgctxt "#31723"
+msgid "Set action for the shortcut.  Choose from various preset selections.  For more control, you may manually enter a Custom action below."
+msgstr "Imposta s'atzione de s'incurtzadura.  Issèbera intre diferentes optziones predefinidas.  Pro tènnere prus controllu, podes insertare a manu un'atzione personalizada inoghe in bassu."
+
+msgctxt "#31724"
+msgid "Set background image for the shortcut."
+msgstr "Imposta s'immàgine de isfundu de s'incurtzadura."
+
+msgctxt "#31725"
+msgid "Set label for the shortcut.  This is usually set automatically when selecting the shortcut, but it can be manually modified if you wish."
+msgstr "Imposta s'eticheta de s'incurtzadura.  De sòlitu s'impostat in automàticu cando seletzionas s'incurtzadura, ma, si lu cheres, la podes modificare a manu."
+
+msgctxt "#31726"
+msgid "Select widget for the shortcut.  Widgets are built-in info scripts that perform various tasks or display useful menus. Some widgets have been set by default but can be changed or removed."
+msgstr "Seletziona su trastu de s'incurtzadura.  Sos trastos sunt script de informatziones integrados chi faghent diferentes atividades o ammustrant menùs ùtiles. Unos cantos trastos sunt impostados in manera predefinida, ma si podent cambiare o bogare."
+
+msgctxt "#31727"
+msgid "Set a custom action for the shortcut.  This is used to override or edit the action taken by the shortcut."
+msgstr "Imposta un'atzione personalizada pro s'incurtzadura.  Custu serbit pro sostituire o modificare s'atzione chi faghet s'incurtzadura."
+
+msgctxt "#31728"
+msgid "Customize submenu for the shortcut.  Submenus can be populated with custom commands, shortcuts, and/or favorites.  The submenu editor will look and operate almost exactly like the main menu editor."
+msgstr "Personaliza su sutamenù de s'incurtzadura.  Sos sutamenùs si podent prenare cun cumandos personalizados, incurtzaduras e/o preferidos.  S'editore de sos sutamenùs at a èssere e at a funtzionare casi in totu comente s'editore de su menù printzipale."
+
+msgctxt "#31729"
+msgid "Close this window.  All changes made in the shortcut editor take effect instantly."
+msgstr "Serra custa ventana.  Totu sas modìficas fatas in s'editore de sas incurtzaduras tenent efetu deretu."
+
+msgctxt "#31730"
+msgid "Create a new shortcut at the bottom of the list."
+msgstr "Crea un'incurtzadura noa a sa fine de sa lista."
+
+msgctxt "#31731"
+msgid "Reset ALL shortcuts back to default.  This will revert any changes to the main menu or submenus and cannot be undone."
+msgstr "Riprìstina TOTU sas incurtzaduras predefinidas.  Custu at a annullare totu sas modìficas a su menù printzipale o a sos sutamenùs e non si podet annullare."
+
+msgctxt "#31732"
+msgid "Are you sure you really want to remove the Settings shortcut?"
+msgstr "Ses seguru chi cheres bogare s'incurtzadura de sas Impostatziones?"
+
+msgctxt "#31733"
+msgid "Enable or Disable the shortcut.  This will leave the menu item in this settings menu but hide it on the real main menu if disabled."
+msgstr "Abìlita o disabìlita s'incurtzadura.  Si est disabilitada, s'elementu at a abarrare in custu menù de impostatziones, ma at a èssere cuadu in su menù printzipale reale."
